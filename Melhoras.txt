@@ -1,0 +1,8 @@
+V2 Correção do warmup
+V2 Export dos intervalos sugeridos para as próximas calibrações
+V3 Calibração do AQU usando subbasin
+V4 Calibração do BSN usando subbasin
+V7 corrigido o truncamento de valores no calibration.cal
+V8 Corrigido o valor do nash ao final da calibração e corrigido o export final do calibration.cal com os melhores resultados de cada estação
+V9 Implementação do 95 ppu
+
